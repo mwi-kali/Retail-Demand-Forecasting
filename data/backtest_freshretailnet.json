@@ -1,0 +1,1643 @@
+{
+  "config": {
+    "source": "freshretailnet",
+    "data": "data/freshretailnet_sample.csv.gz",
+    "cities": 2,
+    "stores_per_city": 3,
+    "seed": 0,
+    "horizon": 7,
+    "residual_days": 28,
+    "n_jobs": 3,
+    "folds": 3,
+    "calibration_folds": 1,
+    "loss": "poisson",
+    "quantile": 0.5,
+    "engine": "hist",
+    "max_iter": null,
+    "out": "reports",
+    "stem": null,
+    "roll_windows": [
+      7,
+      14,
+      28
+    ],
+    "seconds": 208.9,
+    "version": "2.0.0"
+  },
+  "data": {
+    "n_series": 318,
+    "n_nodes_distinct": 654,
+    "n_nodes_12_levels": 1068,
+    "n_days": 97,
+    "first_date": "2024-03-28",
+    "last_date": "2024-07-02",
+    "zero_share": 0.05
+  },
+  "cutoffs": {
+    "0": "2024-06-04",
+    "1": "2024-06-11",
+    "2": "2024-06-18",
+    "3": "2024-06-25"
+  },
+  "primary": "mint_shrink",
+  "selection_wrmsse_calibration": {
+    "bottom_up": 0.9046851815611867,
+    "ols": 0.9044445736395286,
+    "wls_struct": 0.8826437709061884,
+    "wls_var": 0.8743446898267667,
+    "mint_shrink": 0.8679158615602973
+  },
+  "wape": {
+    "total": {
+      "seasonal_naive": 0.0701,
+      "same_weekday_mean": 0.0681,
+      "moving_average_28": 0.1003,
+      "ets": 0.0468,
+      "croston": null,
+      "sba": null,
+      "tsb": null,
+      "adida": null,
+      "ets_sba": 0.0468,
+      "model_base": 0.0475,
+      "bottom_up": 0.053,
+      "ols": 0.0483,
+      "wls_struct": 0.0473,
+      "wls_var": 0.0472,
+      "mint_shrink": 0.0477
+    },
+    "state": {
+      "seasonal_naive": 0.088,
+      "same_weekday_mean": 0.0818,
+      "moving_average_28": 0.1178,
+      "ets": 0.0604,
+      "croston": null,
+      "sba": null,
+      "tsb": null,
+      "adida": null,
+      "ets_sba": 0.0604,
+      "model_base": 0.0755,
+      "bottom_up": 0.0732,
+      "ols": 0.0696,
+      "wls_struct": 0.0673,
+      "wls_var": 0.0671,
+      "mint_shrink": 0.0669
+    },
+    "store": {
+      "seasonal_naive": 0.1208,
+      "same_weekday_mean": 0.1132,
+      "moving_average_28": 0.1398,
+      "ets": 0.0981,
+      "croston": null,
+      "sba": null,
+      "tsb": null,
+      "adida": null,
+      "ets_sba": 0.0981,
+      "model_base": 0.1048,
+      "bottom_up": 0.0978,
+      "ols": 0.0984,
+      "wls_struct": 0.0974,
+      "wls_var": 0.0964,
+      "mint_shrink": 0.097
+    },
+    "cat": {
+      "seasonal_naive": 0.149,
+      "same_weekday_mean": 0.1452,
+      "moving_average_28": 0.1616,
+      "ets": null,
+      "croston": null,
+      "sba": null,
+      "tsb": null,
+      "adida": null,
+      "ets_sba": 0.1215,
+      "model_base": 0.1387,
+      "bottom_up": 0.1242,
+      "ols": 0.1379,
+      "wls_struct": 0.1249,
+      "wls_var": 0.1262,
+      "mint_shrink": 0.1262
+    },
+    "dept": {
+      "seasonal_naive": 0.1864,
+      "same_weekday_mean": 0.1813,
+      "moving_average_28": 0.1934,
+      "ets": null,
+      "croston": null,
+      "sba": null,
+      "tsb": null,
+      "adida": null,
+      "ets_sba": 0.151,
+      "model_base": 0.1686,
+      "bottom_up": 0.1521,
+      "ols": 0.1668,
+      "wls_struct": 0.1501,
+      "wls_var": 0.1516,
+      "mint_shrink": 0.1515
+    },
+    "state_cat": {
+      "seasonal_naive": 0.183,
+      "same_weekday_mean": 0.1721,
+      "moving_average_28": 0.1858,
+      "ets": null,
+      "croston": null,
+      "sba": null,
+      "tsb": null,
+      "adida": null,
+      "ets_sba": 0.1551,
+      "model_base": 0.1712,
+      "bottom_up": 0.1514,
+      "ols": 0.1694,
+      "wls_struct": 0.1531,
+      "wls_var": 0.1542,
+      "mint_shrink": 0.1539
+    },
+    "state_dept": {
+      "seasonal_naive": 0.2228,
+      "same_weekday_mean": 0.2121,
+      "moving_average_28": 0.2216,
+      "ets": null,
+      "croston": null,
+      "sba": null,
+      "tsb": null,
+      "adida": null,
+      "ets_sba": 0.1862,
+      "model_base": 0.1961,
+      "bottom_up": 0.1823,
+      "ols": 0.2007,
+      "wls_struct": 0.1818,
+      "wls_var": 0.1834,
+      "mint_shrink": 0.1828
+    },
+    "store_cat": {
+      "seasonal_naive": 0.2564,
+      "same_weekday_mean": 0.2271,
+      "moving_average_28": 0.2336,
+      "ets": null,
+      "croston": null,
+      "sba": null,
+      "tsb": null,
+      "adida": null,
+      "ets_sba": 0.2042,
+      "model_base": 0.2194,
+      "bottom_up": 0.2083,
+      "ols": 0.2239,
+      "wls_struct": 0.2081,
+      "wls_var": 0.2073,
+      "mint_shrink": 0.207
+    },
+    "store_dept": {
+      "seasonal_naive": 0.3043,
+      "same_weekday_mean": 0.2767,
+      "moving_average_28": 0.2778,
+      "ets": null,
+      "croston": null,
+      "sba": null,
+      "tsb": null,
+      "adida": null,
+      "ets_sba": 0.2512,
+      "model_base": 0.2578,
+      "bottom_up": 0.2468,
+      "ols": 0.2655,
+      "wls_struct": 0.247,
+      "wls_var": 0.2461,
+      "mint_shrink": 0.246
+    },
+    "item": {
+      "seasonal_naive": 0.3019,
+      "same_weekday_mean": 0.2909,
+      "moving_average_28": 0.2885,
+      "ets": null,
+      "croston": 0.2696,
+      "sba": 0.2762,
+      "tsb": 0.2691,
+      "adida": 0.2632,
+      "ets_sba": 0.2762,
+      "model_base": 0.2529,
+      "bottom_up": 0.2494,
+      "ols": 0.2735,
+      "wls_struct": 0.2532,
+      "wls_var": 0.251,
+      "mint_shrink": 0.2496
+    },
+    "item_state": {
+      "seasonal_naive": 0.3464,
+      "same_weekday_mean": 0.3236,
+      "moving_average_28": 0.3217,
+      "ets": null,
+      "croston": 0.302,
+      "sba": 0.3089,
+      "tsb": 0.3015,
+      "adida": 0.2961,
+      "ets_sba": 0.3089,
+      "model_base": 0.2897,
+      "bottom_up": 0.2817,
+      "ols": 0.31,
+      "wls_struct": 0.2859,
+      "wls_var": 0.2829,
+      "mint_shrink": 0.2819
+    },
+    "item_store": {
+      "seasonal_naive": 0.4245,
+      "same_weekday_mean": 0.3907,
+      "moving_average_28": 0.3812,
+      "ets": null,
+      "croston": 0.3616,
+      "sba": 0.3679,
+      "tsb": 0.3612,
+      "adida": 0.3569,
+      "ets_sba": 0.3679,
+      "model_base": 0.35,
+      "bottom_up": 0.35,
+      "ols": 0.3777,
+      "wls_struct": 0.3534,
+      "wls_var": 0.3487,
+      "mint_shrink": 0.3486
+    }
+  },
+  "wape_by_fold": {
+    "total": {
+      "seasonal_naive": [
+        0.09332665307128982,
+        0.07000047734274295,
+        0.048107844850341114
+      ],
+      "same_weekday_mean": [
+        0.03932133365168945,
+        0.09398337011320364,
+        0.06921925131701727
+      ],
+      "moving_average_28": [
+        0.12502801460338095,
+        0.09694021990288415,
+        0.0802431071358201
+      ],
+      "ets": [
+        0.04155893534832132,
+        0.06280513201873009,
+        0.0354753100606187
+      ],
+      "ets_sba": [
+        0.04155893534832132,
+        0.06280513201873009,
+        0.0354753100606187
+      ],
+      "model_base": [
+        0.02775109206526617,
+        0.07954308136490448,
+        0.0337894038544018
+      ],
+      "bottom_up": [
+        0.03765600709092892,
+        0.08074086628057704,
+        0.03948292175813328
+      ],
+      "ols": [
+        0.024374954089283165,
+        0.080256762011251,
+        0.03870623709866033
+      ],
+      "wls_struct": [
+        0.030295897533079357,
+        0.07280909489061402,
+        0.03749198084479101
+      ],
+      "wls_var": [
+        0.0318222928483799,
+        0.07094346670173335,
+        0.03787453643567931
+      ],
+      "mint_shrink": [
+        0.03214855231458465,
+        0.07164629869706476,
+        0.03808296591195374
+      ]
+    },
+    "state": {
+      "seasonal_naive": [
+        0.1033940167293594,
+        0.1001832261760073,
+        0.0609787381171024
+      ],
+      "same_weekday_mean": [
+        0.07921306643598874,
+        0.09398337011320353,
+        0.07184027377601956
+      ],
+      "moving_average_28": [
+        0.1504343242078045,
+        0.10896191329462486,
+        0.09581527341752115
+      ],
+      "ets": [
+        0.06516422376632612,
+        0.06923446298214331,
+        0.047054235553988855
+      ],
+      "ets_sba": [
+        0.06516422376632612,
+        0.06923446298214331,
+        0.047054235553988855
+      ],
+      "model_base": [
+        0.08416967805756798,
+        0.09173559033126957,
+        0.050895947311718454
+      ],
+      "bottom_up": [
+        0.06911047493440242,
+        0.1045624636522159,
+        0.04526455573489939
+      ],
+      "ols": [
+        0.0834068093952346,
+        0.08243057852645196,
+        0.04345953680118463
+      ],
+      "wls_struct": [
+        0.07313170836932181,
+        0.08614285040716241,
+        0.04272724451396273
+      ],
+      "wls_var": [
+        0.07427876153323874,
+        0.08388840630858604,
+        0.043232224308880435
+      ],
+      "mint_shrink": [
+        0.07290801817047365,
+        0.08558190165692632,
+        0.04232877838293924
+      ]
+    },
+    "store": {
+      "seasonal_naive": [
+        0.16706265485617217,
+        0.11571522466319806,
+        0.08208819275854241
+      ],
+      "same_weekday_mean": [
+        0.13611970064075718,
+        0.1084083006231159,
+        0.09638289606251785
+      ],
+      "moving_average_28": [
+        0.17221939684167495,
+        0.13008637543164112,
+        0.11878005080587804
+      ],
+      "ets": [
+        0.13239631956300862,
+        0.10024933944758382,
+        0.06336936138297154
+      ],
+      "ets_sba": [
+        0.13239631956300862,
+        0.10024933944758382,
+        0.06336936138297154
+      ],
+      "model_base": [
+        0.13765320944002846,
+        0.10583749526807318,
+        0.0726148329083603
+      ],
+      "bottom_up": [
+        0.11652759145230353,
+        0.11474947523186818,
+        0.0629917047681817
+      ],
+      "ols": [
+        0.13246221061353203,
+        0.09788844271523629,
+        0.0664548876416127
+      ],
+      "wls_struct": [
+        0.1325263039422967,
+        0.09667795444365097,
+        0.06474480458149634
+      ],
+      "wls_var": [
+        0.1321063680476682,
+        0.0939628505565554,
+        0.06490365909639334
+      ],
+      "mint_shrink": [
+        0.13107018255740355,
+        0.09609614643792709,
+        0.06553934823465257
+      ]
+    },
+    "cat": {
+      "seasonal_naive": [
+        0.1705384787007934,
+        0.14151376399440402,
+        0.13619650604694042
+      ],
+      "same_weekday_mean": [
+        0.1558671162796159,
+        0.13278582732677044,
+        0.14768820242472466
+      ],
+      "moving_average_28": [
+        0.19754255731390835,
+        0.14606458447314213,
+        0.14311907249264813
+      ],
+      "ets_sba": [
+        0.14055768199311314,
+        0.11274048203488043,
+        0.11218585398971075
+      ],
+      "model_base": [
+        0.13390281418278902,
+        0.1476874736082675,
+        0.13426408334994863
+      ],
+      "bottom_up": [
+        0.12702728770424046,
+        0.1248137188960639,
+        0.12088731687160695
+      ],
+      "ols": [
+        0.13644023695071028,
+        0.14812225737873258,
+        0.12903394673920152
+      ],
+      "wls_struct": [
+        0.12298435816328826,
+        0.13006075255302407,
+        0.1215265099319268
+      ],
+      "wls_var": [
+        0.12201071634229319,
+        0.13574064843778186,
+        0.12046454436616313
+      ],
+      "mint_shrink": [
+        0.1206623071004627,
+        0.137066392297348,
+        0.12047563766645096
+      ]
+    },
+    "dept": {
+      "seasonal_naive": [
+        0.20058400103335297,
+        0.1738482270388961,
+        0.18573940716561518
+      ],
+      "same_weekday_mean": [
+        0.1829652339331217,
+        0.18167857575612925,
+        0.179385844248064
+      ],
+      "moving_average_28": [
+        0.21712756094574165,
+        0.18369146715750792,
+        0.1806997811300192
+      ],
+      "ets_sba": [
+        0.15689586314589785,
+        0.14776020951899838,
+        0.14862835391082102
+      ],
+      "model_base": [
+        0.16300515044096583,
+        0.17520054724220574,
+        0.16735677114881972
+      ],
+      "bottom_up": [
+        0.15365578428916132,
+        0.1516179196409608,
+        0.15100721061420722
+      ],
+      "ols": [
+        0.1600967776627627,
+        0.1770844059375018,
+        0.1626148016417597
+      ],
+      "wls_struct": [
+        0.1442813593726484,
+        0.15321533898718737,
+        0.15254570655448
+      ],
+      "wls_var": [
+        0.14319245133280573,
+        0.15911360603713198,
+        0.15183937052631388
+      ],
+      "mint_shrink": [
+        0.14228013173654724,
+        0.15909775805252344,
+        0.15265461626044427
+      ]
+    },
+    "state_cat": {
+      "seasonal_naive": [
+        0.19890088813561976,
+        0.17665353362145256,
+        0.174459716186022
+      ],
+      "same_weekday_mean": [
+        0.1827401665107504,
+        0.15762784523813897,
+        0.1765659215031657
+      ],
+      "moving_average_28": [
+        0.21516600749404624,
+        0.1713307030524233,
+        0.17259030577533138
+      ],
+      "ets_sba": [
+        0.16708078551850739,
+        0.15628046517804164,
+        0.1426337350907344
+      ],
+      "model_base": [
+        0.17631928896949695,
+        0.16884444565007428,
+        0.16865377628603845
+      ],
+      "bottom_up": [
+        0.1518948555249751,
+        0.15862913653597852,
+        0.14368554737289982
+      ],
+      "ols": [
+        0.17256366133573783,
+        0.1733941277880491,
+        0.16230525026838885
+      ],
+      "wls_struct": [
+        0.15452751673300372,
+        0.15530692016839995,
+        0.14964969956264149
+      ],
+      "wls_var": [
+        0.1549474574370931,
+        0.15896632756920845,
+        0.14859397422306841
+      ],
+      "mint_shrink": [
+        0.15412160055042293,
+        0.15900253514282597,
+        0.1484306580790684
+      ]
+    },
+    "state_dept": {
+      "seasonal_naive": [
+        0.2351621855416688,
+        0.21102955485953273,
+        0.22289472412344458
+      ],
+      "same_weekday_mean": [
+        0.21401279557223882,
+        0.2108295298908354,
+        0.21156493629614206
+      ],
+      "moving_average_28": [
+        0.24341540792002475,
+        0.21062511179524415,
+        0.21190402277819886
+      ],
+      "ets_sba": [
+        0.18637925311656184,
+        0.19017767482563402,
+        0.18194380371433755
+      ],
+      "model_base": [
+        0.19930914987097448,
+        0.19490873103223882,
+        0.19434093130003574
+      ],
+      "bottom_up": [
+        0.18147201677613906,
+        0.18575490514592408,
+        0.17945301136329933
+      ],
+      "ols": [
+        0.20011071491976384,
+        0.20457906846104365,
+        0.197428691428877
+      ],
+      "wls_struct": [
+        0.1800174970512113,
+        0.18229690625890566,
+        0.18299066552230364
+      ],
+      "wls_var": [
+        0.18077468938655653,
+        0.18673230649303083,
+        0.1824010450692824
+      ],
+      "mint_shrink": [
+        0.17932553707642654,
+        0.18631292207994216,
+        0.1824882654249162
+      ]
+    },
+    "store_cat": {
+      "seasonal_naive": [
+        0.2884581511591951,
+        0.24587557510620878,
+        0.23670249350321032
+      ],
+      "same_weekday_mean": [
+        0.24744802899651247,
+        0.2140752769505877,
+        0.2208519066544229
+      ],
+      "moving_average_28": [
+        0.2691180795961424,
+        0.21725600573230933,
+        0.21642476868879304
+      ],
+      "ets_sba": [
+        0.22281054638094136,
+        0.20281113926645183,
+        0.18782999604579054
+      ],
+      "model_base": [
+        0.23598603045968247,
+        0.21815310415120379,
+        0.20499500817444918
+      ],
+      "bottom_up": [
+        0.2218820249712102,
+        0.2090043365496893,
+        0.19473398712545037
+      ],
+      "ols": [
+        0.23809314363428608,
+        0.22817053668822312,
+        0.20609256552751204
+      ],
+      "wls_struct": [
+        0.22330038185127812,
+        0.20881519143750857,
+        0.19296488434013606
+      ],
+      "wls_var": [
+        0.22072972023203336,
+        0.2101694101118986,
+        0.19162399666028396
+      ],
+      "mint_shrink": [
+        0.21856125459712372,
+        0.21125201782778763,
+        0.19181871875167064
+      ]
+    },
+    "store_dept": {
+      "seasonal_naive": [
+        0.3254005221564199,
+        0.29087798017926053,
+        0.2977704579167891
+      ],
+      "same_weekday_mean": [
+        0.29016171583574385,
+        0.26874387257151877,
+        0.27192280810026065
+      ],
+      "moving_average_28": [
+        0.299330766912349,
+        0.26625051733986854,
+        0.2689649829275042
+      ],
+      "ets_sba": [
+        0.2546231171905428,
+        0.2583606673012293,
+        0.24072315586421633
+      ],
+      "model_base": [
+        0.26738245701806357,
+        0.2549926715589477,
+        0.2514101737547584
+      ],
+      "bottom_up": [
+        0.2545449750804443,
+        0.24927823228353643,
+        0.23703481695583392
+      ],
+      "ols": [
+        0.2739245287686966,
+        0.2687302360890178,
+        0.254164664622509
+      ],
+      "wls_struct": [
+        0.25598767772739706,
+        0.2464515126514548,
+        0.2388772059321246
+      ],
+      "wls_var": [
+        0.25309780953027516,
+        0.24847586052437623,
+        0.23704966020882828
+      ],
+      "mint_shrink": [
+        0.25058574949106915,
+        0.2494428811738833,
+        0.23815308829855927
+      ]
+    },
+    "item": {
+      "seasonal_naive": [
+        0.301821284723989,
+        0.2901950128698947,
+        0.313950159677893
+      ],
+      "same_weekday_mean": [
+        0.27830575115762946,
+        0.2961637248890178,
+        0.29754934400083277
+      ],
+      "moving_average_28": [
+        0.2918059941186108,
+        0.2901241589456915,
+        0.2838063699077942
+      ],
+      "croston": [
+        0.2693893915650192,
+        0.2704750338948388,
+        0.2687949012061406
+      ],
+      "sba": [
+        0.2758721079418183,
+        0.2826070045409079,
+        0.2701049624183355
+      ],
+      "tsb": [
+        0.2689932450578896,
+        0.2700786779757734,
+        0.2682988799478332
+      ],
+      "adida": [
+        0.25313838932806654,
+        0.2631301892477647,
+        0.2727001769664633
+      ],
+      "ets_sba": [
+        0.2758721079418183,
+        0.2826070045409079,
+        0.2701049624183355
+      ],
+      "model_base": [
+        0.24465333020262195,
+        0.2505725099017642,
+        0.2630065151102771
+      ],
+      "bottom_up": [
+        0.24493919150247867,
+        0.24695517574324177,
+        0.25612531526291743
+      ],
+      "ols": [
+        0.2705504428765119,
+        0.2689782937692491,
+        0.28075035572594453
+      ],
+      "wls_struct": [
+        0.2500635212574019,
+        0.24599446870790057,
+        0.2634248381520052
+      ],
+      "wls_var": [
+        0.24724516767214835,
+        0.24852873150932017,
+        0.2571688303400317
+      ],
+      "mint_shrink": [
+        0.24463483341668932,
+        0.24747289764154415,
+        0.25658814018095477
+      ]
+    },
+    "item_state": {
+      "seasonal_naive": [
+        0.342920553157011,
+        0.33175320645808015,
+        0.36451172768134316
+      ],
+      "same_weekday_mean": [
+        0.30728856383499237,
+        0.32569471728458077,
+        0.3370765933400005
+      ],
+      "moving_average_28": [
+        0.32059980607855376,
+        0.32090070116927993,
+        0.3234855163945353
+      ],
+      "croston": [
+        0.2962100826949196,
+        0.3014289300145019,
+        0.3080122762306954
+      ],
+      "sba": [
+        0.3013857046969817,
+        0.3139381239394153,
+        0.3108692447539732
+      ],
+      "tsb": [
+        0.2957590057962314,
+        0.30096895273637675,
+        0.30742411445824497
+      ],
+      "adida": [
+        0.2819046824984067,
+        0.2955971210169441,
+        0.3100737977229764
+      ],
+      "ets_sba": [
+        0.3013857046969817,
+        0.3139381239394153,
+        0.3108692447539732
+      ],
+      "model_base": [
+        0.2904541507785261,
+        0.28273836148935233,
+        0.29599317704949796
+      ],
+      "bottom_up": [
+        0.27463395886936104,
+        0.28091121076041037,
+        0.28923075267200793
+      ],
+      "ols": [
+        0.3124456040164081,
+        0.303177168764729,
+        0.3145491533063086
+      ],
+      "wls_struct": [
+        0.2856144085042817,
+        0.27827136724679075,
+        0.29388124239932506
+      ],
+      "wls_var": [
+        0.27963843807662647,
+        0.2797523705409815,
+        0.2892304656471107
+      ],
+      "mint_shrink": [
+        0.2787357356229142,
+        0.27877825298599807,
+        0.28800114429708834
+      ]
+    },
+    "item_store": {
+      "seasonal_naive": [
+        0.43023888460499693,
+        0.405065708064522,
+        0.438688522152287
+      ],
+      "same_weekday_mean": [
+        0.38476048912043653,
+        0.3845619095178472,
+        0.4025240818056428
+      ],
+      "moving_average_28": [
+        0.3843274090741593,
+        0.3749332769264583,
+        0.3844559957681242
+      ],
+      "croston": [
+        0.360318542729018,
+        0.35708206607964116,
+        0.36752875075989044
+      ],
+      "sba": [
+        0.36582298915839284,
+        0.36710551920598183,
+        0.3705505342304877
+      ],
+      "tsb": [
+        0.3589668415913264,
+        0.35618158164698455,
+        0.3684084136030941
+      ],
+      "adida": [
+        0.3483472699249127,
+        0.3546573355681283,
+        0.3673671271124604
+      ],
+      "ets_sba": [
+        0.36582298915839284,
+        0.36710551920598183,
+        0.3705505342304877
+      ],
+      "model_base": [
+        0.3497776807423071,
+        0.3459663516132534,
+        0.35439995170564426
+      ],
+      "bottom_up": [
+        0.3497776807423071,
+        0.3459663516132534,
+        0.35439995170564426
+      ],
+      "ols": [
+        0.38344164430293487,
+        0.36818185793818803,
+        0.38189249821720733
+      ],
+      "wls_struct": [
+        0.3570766803695513,
+        0.34343251253113644,
+        0.3599017225006483
+      ],
+      "wls_var": [
+        0.3495641823450266,
+        0.34122112628016427,
+        0.3555550245035524
+      ],
+      "mint_shrink": [
+        0.34812327465219944,
+        0.34163724885521674,
+        0.3562350611179361
+      ]
+    }
+  },
+  "headline": {
+    "total": {
+      "strongest_baseline": "ets",
+      "baseline_wape": 0.0468,
+      "model_wape": 0.0477,
+      "model_base_wape": 0.0475,
+      "change_pct": 1.8921,
+      "diff_ci_low": -0.0094,
+      "diff_ci_high": 0.0088,
+      "folds_won": "1/3",
+      "verdict": "tie"
+    },
+    "state": {
+      "strongest_baseline": "ets",
+      "baseline_wape": 0.0604,
+      "model_wape": 0.0669,
+      "model_base_wape": 0.0755,
+      "change_pct": 10.713,
+      "diff_ci_low": -0.0047,
+      "diff_ci_high": 0.0163,
+      "folds_won": "1/3",
+      "verdict": "tie"
+    },
+    "store": {
+      "strongest_baseline": "ets",
+      "baseline_wape": 0.0981,
+      "model_wape": 0.097,
+      "model_base_wape": 0.1048,
+      "change_pct": -1.1337,
+      "diff_ci_low": -0.0042,
+      "diff_ci_high": 0.0022,
+      "folds_won": "2/3",
+      "verdict": "tie"
+    },
+    "cat": {
+      "strongest_baseline": "ets_sba",
+      "baseline_wape": 0.1215,
+      "model_wape": 0.1262,
+      "model_base_wape": 0.1387,
+      "change_pct": 3.897,
+      "diff_ci_low": -0.0199,
+      "diff_ci_high": 0.0243,
+      "folds_won": "1/3",
+      "verdict": "tie"
+    },
+    "dept": {
+      "strongest_baseline": "ets_sba",
+      "baseline_wape": 0.151,
+      "model_wape": 0.1515,
+      "model_base_wape": 0.1686,
+      "change_pct": 0.363,
+      "diff_ci_low": -0.0146,
+      "diff_ci_high": 0.0113,
+      "folds_won": "1/3",
+      "verdict": "tie"
+    },
+    "state_cat": {
+      "strongest_baseline": "ets_sba",
+      "baseline_wape": 0.1551,
+      "model_wape": 0.1539,
+      "model_base_wape": 0.1712,
+      "change_pct": -0.8172,
+      "diff_ci_low": -0.013,
+      "diff_ci_high": 0.0058,
+      "folds_won": "1/3",
+      "verdict": "tie"
+    },
+    "state_dept": {
+      "strongest_baseline": "ets_sba",
+      "baseline_wape": 0.1862,
+      "model_wape": 0.1828,
+      "model_base_wape": 0.1961,
+      "change_pct": -1.8255,
+      "diff_ci_low": -0.0071,
+      "diff_ci_high": 0.0005,
+      "folds_won": "2/3",
+      "verdict": "tie"
+    },
+    "store_cat": {
+      "strongest_baseline": "ets_sba",
+      "baseline_wape": 0.2042,
+      "model_wape": 0.207,
+      "model_base_wape": 0.2194,
+      "change_pct": 1.4053,
+      "diff_ci_low": -0.0042,
+      "diff_ci_high": 0.0084,
+      "folds_won": "1/3",
+      "verdict": "tie"
+    },
+    "store_dept": {
+      "strongest_baseline": "ets_sba",
+      "baseline_wape": 0.2512,
+      "model_wape": 0.246,
+      "model_base_wape": 0.2578,
+      "change_pct": -2.074,
+      "diff_ci_low": -0.0089,
+      "diff_ci_high": -0.0026,
+      "folds_won": "3/3",
+      "verdict": "model"
+    },
+    "item": {
+      "strongest_baseline": "adida",
+      "baseline_wape": 0.2632,
+      "model_wape": 0.2496,
+      "model_base_wape": 0.2529,
+      "change_pct": -5.1365,
+      "diff_ci_low": -0.0161,
+      "diff_ci_high": -0.0085,
+      "folds_won": "3/3",
+      "verdict": "model"
+    },
+    "item_state": {
+      "strongest_baseline": "adida",
+      "baseline_wape": 0.2961,
+      "model_wape": 0.2819,
+      "model_base_wape": 0.2897,
+      "change_pct": -4.8011,
+      "diff_ci_low": -0.0221,
+      "diff_ci_high": -0.0032,
+      "folds_won": "3/3",
+      "verdict": "model"
+    },
+    "item_store": {
+      "strongest_baseline": "adida",
+      "baseline_wape": 0.3569,
+      "model_wape": 0.3486,
+      "model_base_wape": 0.35,
+      "change_pct": -2.3198,
+      "diff_ci_low": -0.013,
+      "diff_ci_high": -0.0002,
+      "folds_won": "3/3",
+      "verdict": "model"
+    }
+  },
+  "wrmsse": {
+    "wls_var": {
+      "mean": 0.7119,
+      "min_fold": 0.649,
+      "max_fold": 0.798,
+      "fold_1": 0.649,
+      "fold_2": 0.798,
+      "fold_3": 0.6888,
+      "calibration_fold": 0.8743
+    },
+    "wls_struct": {
+      "mean": 0.7128,
+      "min_fold": 0.649,
+      "max_fold": 0.7967,
+      "fold_1": 0.649,
+      "fold_2": 0.7967,
+      "fold_3": 0.6927,
+      "calibration_fold": 0.8826
+    },
+    "mint_shrink": {
+      "mean": 0.7135,
+      "min_fold": 0.6475,
+      "max_fold": 0.8034,
+      "fold_1": 0.6475,
+      "fold_2": 0.8034,
+      "fold_3": 0.6895,
+      "calibration_fold": 0.8679
+    },
+    "bottom_up": {
+      "mean": 0.7299,
+      "min_fold": 0.6647,
+      "max_fold": 0.8282,
+      "fold_1": 0.6647,
+      "fold_2": 0.8282,
+      "fold_3": 0.6967,
+      "calibration_fold": 0.9047
+    },
+    "ets_sba": {
+      "mean": 0.7354,
+      "min_fold": 0.7019,
+      "max_fold": 0.8018,
+      "fold_1": 0.7019,
+      "fold_2": 0.8018,
+      "fold_3": 0.7024,
+      "calibration_fold": 0.8419
+    },
+    "model_base": {
+      "mean": 0.7395,
+      "min_fold": 0.6718,
+      "max_fold": 0.8285,
+      "fold_1": 0.6718,
+      "fold_2": 0.8285,
+      "fold_3": 0.7183,
+      "calibration_fold": 0.8925
+    },
+    "ols": {
+      "mean": 0.7525,
+      "min_fold": 0.6882,
+      "max_fold": 0.8467,
+      "fold_1": 0.6882,
+      "fold_2": 0.8467,
+      "fold_3": 0.7226,
+      "calibration_fold": 0.9044
+    },
+    "same_weekday_mean": {
+      "mean": 0.8002,
+      "min_fold": 0.7462,
+      "max_fold": 0.8545,
+      "fold_1": 0.7462,
+      "fold_2": 0.8545,
+      "fold_3": 0.8,
+      "calibration_fold": 0.9161
+    },
+    "seasonal_naive": {
+      "mean": 0.9037,
+      "min_fold": 0.8533,
+      "max_fold": 0.9298,
+      "fold_1": 0.9279,
+      "fold_2": 0.9298,
+      "fold_3": 0.8533,
+      "calibration_fold": 0.9443
+    },
+    "moving_average_28": {
+      "mean": 0.9274,
+      "min_fold": 0.9104,
+      "max_fold": 0.9546,
+      "fold_1": 0.9546,
+      "fold_2": 0.9173,
+      "fold_3": 0.9104,
+      "calibration_fold": 0.8475
+    }
+  },
+  "wrmsse_by_level": {
+    "mint_shrink": {
+      "total": 0.3577,
+      "state": 0.4627,
+      "store": 0.6309,
+      "cat": 0.676,
+      "dept": 0.7296,
+      "state_cat": 0.721,
+      "state_dept": 0.7626,
+      "store_cat": 0.8141,
+      "store_dept": 0.8358,
+      "item": 0.8368,
+      "item_state": 0.8571,
+      "item_store": 0.8771
+    },
+    "same_weekday_mean": {
+      "total": 0.4689,
+      "state": 0.5387,
+      "store": 0.7507,
+      "cat": 0.7622,
+      "dept": 0.8232,
+      "state_cat": 0.787,
+      "state_dept": 0.8488,
+      "store_cat": 0.8787,
+      "store_dept": 0.9106,
+      "item": 0.9312,
+      "item_state": 0.9464,
+      "item_store": 0.9565
+    },
+    "ets_sba": {
+      "total": 0.3522,
+      "state": 0.4378,
+      "store": 0.6606,
+      "cat": 0.6773,
+      "dept": 0.735,
+      "state_cat": 0.7488,
+      "state_dept": 0.7801,
+      "store_cat": 0.8187,
+      "store_dept": 0.8577,
+      "item": 0.9149,
+      "item_state": 0.9248,
+      "item_store": 0.9163
+    }
+  },
+  "weekly_store_dept": {
+    "mint_shrink": {
+      "weekly_wape": 0.1464,
+      "mean_abs_error_units": 2.5579,
+      "bias_pct": -2.992
+    },
+    "bottom_up": {
+      "weekly_wape": 0.1468,
+      "mean_abs_error_units": 2.566,
+      "bias_pct": -2.9031
+    },
+    "wls_var": {
+      "weekly_wape": 0.1475,
+      "mean_abs_error_units": 2.5774,
+      "bias_pct": -2.905
+    },
+    "wls_struct": {
+      "weekly_wape": 0.1479,
+      "mean_abs_error_units": 2.5847,
+      "bias_pct": -2.9077
+    },
+    "seasonal_naive": {
+      "weekly_wape": 0.1515,
+      "mean_abs_error_units": 2.6472,
+      "bias_pct": -3.2767
+    },
+    "ets_sba": {
+      "weekly_wape": 0.1524,
+      "mean_abs_error_units": 2.6632,
+      "bias_pct": -4.1373
+    },
+    "model_base": {
+      "weekly_wape": 0.156,
+      "mean_abs_error_units": 2.7254,
+      "bias_pct": -2.8604
+    },
+    "ols": {
+      "weekly_wape": 0.1612,
+      "mean_abs_error_units": 2.8164,
+      "bias_pct": -2.1687
+    },
+    "same_weekday_mean": {
+      "weekly_wape": 0.1745,
+      "mean_abs_error_units": 3.0485,
+      "bias_pct": -5.5369
+    },
+    "moving_average_28": {
+      "weekly_wape": 0.1745,
+      "mean_abs_error_units": 3.0485,
+      "bias_pct": -5.5369
+    }
+  },
+  "weekly_store_dept_mean_actual_units": 17.5,
+  "dept_weekly_wape": {
+    "sub_17": {
+      "mint_shrink": 0.1517,
+      "ets_sba": 0.1073
+    },
+    "sub_25": {
+      "mint_shrink": 0.1241,
+      "ets_sba": 0.1068
+    },
+    "sub_27": {
+      "mint_shrink": 0.1328,
+      "ets_sba": 0.1216
+    },
+    "sub_28": {
+      "mint_shrink": 0.0765,
+      "ets_sba": 0.0981
+    },
+    "sub_29": {
+      "mint_shrink": 0.1734,
+      "ets_sba": 0.189
+    },
+    "sub_33": {
+      "mint_shrink": 0.2724,
+      "ets_sba": 0.2147
+    },
+    "sub_38": {
+      "mint_shrink": 0.1473,
+      "ets_sba": 0.1464
+    },
+    "sub_43": {
+      "mint_shrink": 0.2609,
+      "ets_sba": 0.2397
+    },
+    "sub_50": {
+      "mint_shrink": 0.1557,
+      "ets_sba": 0.1517
+    },
+    "sub_53": {
+      "mint_shrink": 0.28,
+      "ets_sba": 0.276
+    },
+    "sub_58": {
+      "mint_shrink": 0.1593,
+      "ets_sba": 0.189
+    },
+    "sub_6": {
+      "mint_shrink": 0.1017,
+      "ets_sba": 0.1324
+    },
+    "sub_60": {
+      "mint_shrink": 0.2715,
+      "ets_sba": 0.24
+    },
+    "sub_61": {
+      "mint_shrink": 0.2403,
+      "ets_sba": 0.3028
+    },
+    "sub_64": {
+      "mint_shrink": 0.0829,
+      "ets_sba": 0.055
+    },
+    "sub_68": {
+      "mint_shrink": 0.1351,
+      "ets_sba": 0.2038
+    },
+    "sub_69": {
+      "mint_shrink": 0.1127,
+      "ets_sba": 0.2682
+    },
+    "sub_7": {
+      "mint_shrink": 0.2409,
+      "ets_sba": 0.2833
+    },
+    "sub_72": {
+      "mint_shrink": 0.2188,
+      "ets_sba": 0.2422
+    },
+    "sub_75": {
+      "mint_shrink": 0.1848,
+      "ets_sba": 0.1161
+    },
+    "sub_76": {
+      "mint_shrink": 0.2067,
+      "ets_sba": 0.2259
+    },
+    "sub_78": {
+      "mint_shrink": 0.2037,
+      "ets_sba": 0.1649
+    },
+    "sub_79": {
+      "mint_shrink": 0.1295,
+      "ets_sba": 0.1093
+    },
+    "sub_80": {
+      "mint_shrink": 0.1065,
+      "ets_sba": 0.1015
+    }
+  },
+  "intervals": {
+    "mint_shrink": {
+      "wspl": 0.1948,
+      "wspl_by_fold": [
+        0.1835,
+        0.2137,
+        0.1872
+      ],
+      "by_level": {
+        "total": {
+          "coverage_80%": 0.9524,
+          "coverage_95%": 0.9524,
+          "wspl_level": 0.1249
+        },
+        "state": {
+          "coverage_80%": 0.9762,
+          "coverage_95%": 1.0,
+          "wspl_level": 0.1393
+        },
+        "store": {
+          "coverage_80%": 0.9286,
+          "coverage_95%": 1.0,
+          "wspl_level": 0.1705
+        },
+        "cat": {
+          "coverage_80%": 0.8209,
+          "coverage_95%": 0.9637,
+          "wspl_level": 0.1785
+        },
+        "dept": {
+          "coverage_80%": 0.8142,
+          "coverage_95%": 0.9791,
+          "wspl_level": 0.1958
+        },
+        "state_cat": {
+          "coverage_80%": 0.8083,
+          "coverage_95%": 0.9586,
+          "wspl_level": 0.1894
+        },
+        "state_dept": {
+          "coverage_80%": 0.8254,
+          "coverage_95%": 0.9719,
+          "wspl_level": 0.2027
+        },
+        "store_cat": {
+          "coverage_80%": 0.8199,
+          "coverage_95%": 0.9673,
+          "wspl_level": 0.2105
+        },
+        "store_dept": {
+          "coverage_80%": 0.8117,
+          "coverage_95%": 0.9643,
+          "wspl_level": 0.2202
+        },
+        "item": {
+          "coverage_80%": 0.8137,
+          "coverage_95%": 0.9615,
+          "wspl_level": 0.2308
+        },
+        "item_state": {
+          "coverage_80%": 0.7865,
+          "coverage_95%": 0.9516,
+          "wspl_level": 0.2357
+        },
+        "item_store": {
+          "coverage_80%": 0.7764,
+          "coverage_95%": 0.9432,
+          "wspl_level": 0.2394
+        }
+      }
+    },
+    "same_weekday_mean": {
+      "wspl": 0.2122,
+      "wspl_by_fold": [
+        0.2087,
+        0.2238,
+        0.204
+      ],
+      "by_level": {
+        "total": {
+          "coverage_80%": 1.0,
+          "coverage_95%": 1.0,
+          "wspl_level": 0.1392
+        },
+        "state": {
+          "coverage_80%": 0.9762,
+          "coverage_95%": 1.0,
+          "wspl_level": 0.1449
+        },
+        "store": {
+          "coverage_80%": 0.9286,
+          "coverage_95%": 0.9921,
+          "wspl_level": 0.1871
+        },
+        "cat": {
+          "coverage_80%": 0.805,
+          "coverage_95%": 0.9705,
+          "wspl_level": 0.1992
+        },
+        "dept": {
+          "coverage_80%": 0.8328,
+          "coverage_95%": 0.9837,
+          "wspl_level": 0.2171
+        },
+        "state_cat": {
+          "coverage_80%": 0.8208,
+          "coverage_95%": 0.9674,
+          "wspl_level": 0.2041
+        },
+        "state_dept": {
+          "coverage_80%": 0.8247,
+          "coverage_95%": 0.9719,
+          "wspl_level": 0.2202
+        },
+        "store_cat": {
+          "coverage_80%": 0.8264,
+          "coverage_95%": 0.9692,
+          "wspl_level": 0.2257
+        },
+        "store_dept": {
+          "coverage_80%": 0.8095,
+          "coverage_95%": 0.9643,
+          "wspl_level": 0.2363
+        },
+        "item": {
+          "coverage_80%": 0.8137,
+          "coverage_95%": 0.9666,
+          "wspl_level": 0.2559
+        },
+        "item_state": {
+          "coverage_80%": 0.787,
+          "coverage_95%": 0.9553,
+          "wspl_level": 0.2588
+        },
+        "item_store": {
+          "coverage_80%": 0.7763,
+          "coverage_95%": 0.9486,
+          "wspl_level": 0.2574
+        }
+      }
+    }
+  },
+  "interval_by_horizon": {
+    "1": {
+      "width_80_median": 0.7478,
+      "coverage_80": 0.8419
+    },
+    "2": {
+      "width_80_median": 0.7812,
+      "coverage_80": 0.8529
+    },
+    "3": {
+      "width_80_median": 0.783,
+      "coverage_80": 0.7668
+    },
+    "4": {
+      "width_80_median": 0.5997,
+      "coverage_80": 0.7183
+    },
+    "5": {
+      "width_80_median": 0.5798,
+      "coverage_80": 0.8075
+    },
+    "6": {
+      "width_80_median": 0.7226,
+      "coverage_80": 0.7903
+    },
+    "7": {
+      "width_80_median": 0.7366,
+      "coverage_80": 0.8185
+    }
+  },
+  "demand_class": {
+    "erratic": {
+      "mint_shrink": 0.51,
+      "model_base": 0.4976,
+      "same_weekday_mean": 0.8081,
+      "moving_average_28": 0.8086,
+      "sba": 0.7062,
+      "tsb": 0.7173,
+      "adida": 0.6708,
+      "share_of_series": 0.0618,
+      "share_of_units": 0.0452
+    },
+    "intermittent": {
+      "mint_shrink": 0.4914,
+      "model_base": 0.4849,
+      "same_weekday_mean": 0.6242,
+      "moving_average_28": 0.6067,
+      "sba": 0.5923,
+      "tsb": 0.5671,
+      "adida": 0.5302,
+      "share_of_series": 0.0231,
+      "share_of_units": 0.0156
+    },
+    "lumpy": {
+      "mint_shrink": 0.9207,
+      "model_base": 1.1065,
+      "same_weekday_mean": 1.2701,
+      "moving_average_28": 1.1546,
+      "sba": 1.1718,
+      "tsb": 1.1498,
+      "adida": 1.0345,
+      "share_of_series": 0.0073,
+      "share_of_units": 0.0019
+    },
+    "smooth": {
+      "mint_shrink": 0.3374,
+      "model_base": 0.3392,
+      "same_weekday_mean": 0.3649,
+      "moving_average_28": 0.3553,
+      "sba": 0.3462,
+      "tsb": 0.339,
+      "adida": 0.3376,
+      "share_of_series": 0.9078,
+      "share_of_units": 0.9373
+    }
+  },
+  "importance": {
+    "roll_mean_7": 0.82966,
+    "roll_mean_14": 0.75767,
+    "ALL known-future covariates": 0.27814,
+    "price": 0.19445,
+    "same_weekday_mean": 0.12429,
+    "roll_mean_28": 0.0934,
+    "store_id": 0.07729,
+    "price_vs_28d_mean": 0.03833,
+    "dept_id": 0.0262,
+    "event_today": 0.01109,
+    "day_of_week": 0.01008,
+    "roll_std_28": 0.00941,
+    "price_change_7d": 0.00876,
+    "sales_lag_7": 0.00752,
+    "cat_id": 0.00709,
+    "day_of_month": 0.00605,
+    "state_id": 0.00389,
+    "snap": 0.00318,
+    "sales_lag_28": 0.0031,
+    "level": 0.00218,
+    "zero_share_28": 0.00203,
+    "sales_lag_21": 0.00182,
+    "event_tomorrow": 0.00093,
+    "month": 0.0,
+    "days_since_sale": -0.00094,
+    "sales_lag_14": -0.00167
+  },
+  "mint_lambda": {
+    "0": 0.936,
+    "1": 0.9257,
+    "2": 0.9033,
+    "3": 0.9078
+  },
+  "seconds_per_fold": {
+    "seasonal_naive": 0.0,
+    "same_weekday_mean": 0.0,
+    "moving_average_28": 0.0,
+    "ets": 11.05,
+    "croston": 0.02,
+    "sba": 0.02,
+    "tsb": 0.0,
+    "adida": 0.05,
+    "count_model": 20.47,
+    "aggregate_model": 18.83,
+    "reconcile_all": 0.02
+  }
+}
